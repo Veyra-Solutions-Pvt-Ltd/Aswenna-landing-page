@@ -101,7 +101,6 @@ if (problems.length) {
     2. Drop the VITE_ prefix. A name without it is never inlined, and is
        read only by server-side code.
     3. Read it from a serverless function instead of the browser.
-       docs/FORM-AND-SECRETS.md section 5 has working examples.
 
   If a name is genuinely public - a form id, a published endpoint - add it
   to ALLOWED in scripts/check-env.mjs with a comment saying why.
